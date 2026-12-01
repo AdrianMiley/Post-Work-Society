@@ -93,7 +93,12 @@ For example, in a conversation as a reply to a point I was making about democrac
 Both of these quotes may well have been right 150 years ago but things have moved on quite a bit since then. 
 For example, back in 1850 Women and most Working Class Men (who didn't own property of sufficient value) could not vote and hence had no say in who was elected to parliament.
 
-However, that is not true nowadays and, if democracy works as intended (a big "if") then "...equal rights and duties, and the abolition of all class rule" has already been achieved without the power of the state disappearing or being transformed into administrative functions.
+However, that is not true nowadays and, if democracy works as intended (a big "if") then "...equal rights and duties, and the abolition of all class rule" has already been achieved in most of the developed nations without the power of the state disappearing or being transformed into purely administrative functions.
 
-So quite clearly those kind of quotes can no longer be taken verbatim because the modern context is significantly different. 
+There was also a much clearer delineation between those that had property and those that did not and and those that had the power to make nationally important decisions and those that did not.
+
+So quite clearly those kind of contextual quotes can no longer be taken verbatim because the modern context is significantly different. 
 Consequently, I much prefer a more modern less literal interpretation of those early works.
+
+That's not to say that all historical quotes are meaningless in the modern world.
+

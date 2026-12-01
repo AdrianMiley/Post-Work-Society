@@ -30,5 +30,4 @@ However, because there is such a huge amount of data and information available I
 | [Wikipedia Knowledge Articles](./WikipediaKnowledgeArticles) | I use a lot of references to Wikipedia pages because, in my opinion, Wikipedia is the best on-line encyclopedia and a great start point for digging into definitions of things. |
 | [Further Reading](./FurtherReading)                          | Links to miscellaneous articles expressing ideas and opinions that I found interesting                                                                                          |
 | [Data Sources](./DataSources)                                |                                                                                                                                                                                 |
-| [Analysis](./AnalysisOverview)                               |                                                                                                                                                                                 |
 

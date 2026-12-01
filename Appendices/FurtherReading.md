@@ -76,7 +76,7 @@ I know that's a bad habit and likely means that I'll miss some significant detai
 |Avril Chester| [Leading with Humanity in an AI World]()                                                                            |
 
 Note:
-1. I included Karl Marx's "Kapital" which I have actually but that's honestly a seriously difficult set of books to read and unless you're a masochist (I was 40 years ago) would be much better off reading the much, much shorter summary written by Mary Marcy listed in the on-line articles below.  
+1. I included Karl Marx's "Kapital" which I have actually read but that's honestly a seriously difficult set of books to read and unless you're a masochist (I was 40 years ago) you would be much better off reading the much, much shorter summary written by Mary Marcy listed in the on-line articles below.  
 
 ##  On-Line Articles
 

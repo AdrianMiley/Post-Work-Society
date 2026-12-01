@@ -11,7 +11,8 @@ This section provides a complete hierarchical set of links to each distinct page
 2. [Introduction](./Introduction/IntroductionSummary)
    1. [Scope and Objectives](Introduction/ScopeObjectives)
    2. [Ignoring "The Left" and "The Right"](Introduction/IgnoringLeftAndRight)
-   3. [Importance of Context](Introduction/ImportanceOfContext)
+   3. [How To Read THis Book](Introduction/HowToReadThisBook)
+   4. [Importance of Context](Introduction/ImportanceOfContext)
 4. [Design Principles](DesignPrinciples/DesignPrinciplesSummary)
    1. [What Are Design Principles](DesignPrinciples/WhatAreDesignPrinciples)
    2. [Prioritizing People](DesignPrinciples/PrioritizingPeople)
@@ -112,14 +113,5 @@ This section provides a complete hierarchical set of links to each distinct page
     1. [Wikipedia Knowledge Articles](./Appendices/WikipediaKnowledgeArticles)
     2. [Data Sources](./Appendices/DataSources)
     3. [Further Reading](./Appendices/FurtherReading)
-    4. [Data Analysis](./Appendices/AnalysisOverview)
-       1. [Analysis of Debt](./Appendices/Analysis/AnalysisOfDebt)
-       2. Distribution of Resources
-       3. [Distribution of Wealth](./Appendices/Analysis/DistributionOfWealth)
-       4. [Water Pollution](./Appendices/Analysis/WaterPollution)
-       5. [Energy Research]
-          1. [Energy Consumption](./Appendices/Analysis/EnergyConsumption)
-          2. [Geo-Thermal Energy](./Appendices/Analysis/GeoThermalEnergy)
-    5. [Using Artificial Intelligence](./Appendices/AIExampleConversations)
 
 

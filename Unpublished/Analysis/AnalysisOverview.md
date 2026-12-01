@@ -1,7 +1,7 @@
 ---
 title: Analysis
 layout: default
-parent: Appendices
+parent: Notes
 nav_order: 4
 ---
 #   Data Analysis
@@ -52,7 +52,7 @@ In addition, any number that looks like it is a precise number should be treated
 
 ##   Using Generative Artificial Intelligence
 
-As outlined in the Enabling Technology section I am a firm believer that [Artificial Intelligence](../EnablingTechnologies/ComputerizedSystems/ArtificialIntelligence.md) is one of the most significant technology developments of the past few decades.
+As outlined in the Enabling Technology section I am a firm believer that [Artificial Intelligence](../../EnablingTechnologies/ComputerizedSystems/ArtificialIntelligence.md) is one of the most significant technology developments of the past few decades.
 
 Back in the days when I used to build Big-Data Analytics applications I used to spend a lot of time writing code, mostly SQL & Python, to extract and analyze data to produce reports.
 This was always many hours work and very rarely did anyone get the answer they expected on the first pas through so lots of iterations to refine complex queries.  
