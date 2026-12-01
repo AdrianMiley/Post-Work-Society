@@ -6,7 +6,9 @@ nav_order: 1
 ---
 # Wikipedia Knowledge Articles
 
-I use a lot of references to Wikipedia pages because Wikipedia is a great start point for anyone that wants to read more detail on a particular topic and contains many cross-references and external links that provide additional information.
+I use a lot of references to Wikipedia pages because Wikipedia is a great start point for anyone that wants to read more detail on a particular topic and contains many cross-references and external links that provide additional information. 
+
+It's probably cheating a bit but why bother reinventing the wheel when someone else has already done a great job of summarising a topic and providing references to other sources.
 
 | Term                                                                                                        | Summary                                                                                                                                                                                            |
 |-------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -29,4 +31,5 @@ I use a lot of references to Wikipedia pages because Wikipedia is a great start 
 | [Big Design Up-Front](https://en.wikipedia.org/wiki/Big_design_up_front)                                    |                                                                                                                                                                                                    |
 | [Internet Of Things](https://en.wikipedia.org/wiki/Internet_of_things)                                      |                                                                                                                                                                                                    |
 | [Post Work Society](https://en.wikipedia.org/wiki/Post-work_society)                                       ||
-| [Modern Monetary Theory](https://en.wikipedia.org/wiki/Modern_Monetary_Theory)                              |
+| [Modern Monetary Theory](https://en.wikipedia.org/wiki/Modern_Monetary_Theory)                              ||
+| [Post-Industrial Society](https://en.wikipedia.org/wiki/Post-industrial_society)                          ||
