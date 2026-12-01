@@ -10,7 +10,7 @@ A Post Work Society is a utopian vision of a future society in which traditional
 It's not a new concept. 
 In fact the concept has been around for a couple of centuries with the first mentions appearing in the 1840's as a result of the technological advances made in the first Industrial Revolution. 
 
-I first came across the concept in the 1970's when I read a book called "_The Post Industrial Society_" by Daniel Bell. The book was written in 1973 and it was a very forward thinking book for its time. It was one of the first books to predict the rise of the service economy and the decline of manufacturing jobs. It also predicted that technology would lead to a reduction in the number of hours people would need to work and that this would lead to a more fulfilling life for people. It's an idea that has stuck with me for the last 50 years.
+I first came across the concept in the 1970's in "_The Coming of Post Industrial Society_" by Daniel Bell (and I still have a beaten up copy). Amongst other things it was one of the first books to predict the rise of the service economy and that technology would lead to the decline of manufacturing jobs. I didn't appreciate everything in the book at the time (it's a mammoth book) but the core idea is one that has stuck with me for the last 50 years.
 
 However, despite these early visions, the transition to a post-work society has been slow and uneven (some would say non-existent) and whilst technology has advanced rapidly, societal structures and economic systems have not fully adapted to accommodate the potential for reduced work hours and increased leisure time.
 
