@@ -65,18 +65,20 @@ I know that's a bad habit and likely means that I'll miss some significant detai
 | Author                                                                         | Worth Reading                                                                                                       | Core Concept                                                               |
 |--------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------|
 | [Nick Srnicek](https://en.wikipedia.org/wiki/Nick_Srnicek)                     | [Inventing the Future](https://en.wikipedia.org/wiki/Inventing_the_Future:_Postcapitalism_and_a_World_Without_Work) | Automation & tech-monopolies                                               |
+| Daniel Bell| [The Coming of Post Industrial Society](https://en.wikipedia.org/wiki/The_Coming_of_Post_Industrial_Society) | Post-industrial society                                                    |
 | [Aaron Bastani](https://en.wikipedia.org/wiki/Aaron_Bastani)                   | [Fully Automated Luxury...](https://en.wikipedia.org/wiki/Fully_Automated_Luxury_Communism)                         | Luxury tech-communism                                                      |
 | [David Graeber](https://en.wikipedia.org/wiki/David_Graeber)                   | [Bullshit Jobs](https://en.wikipedia.org/wiki/Bullshit_Jobs)                                                        | Eliminating useless "make work" jobs                                       |
 | [Paul Mason](https://en.wikipedia.org/wiki/Paul_Mason_(journalist))            | [Post Capitalism](https://en.wikipedia.org/wiki/PostCapitalism)                                                     | Free digital abundance                                                     |
 | [Rutger Bregman](https://en.wikipedia.org/wiki/Rutger_Bregman)                 | [Utopia for Realists](https://en.wikipedia.org/wiki/Utopia_for_Realists)                                            | Practical utopian policies                                                 |
-| [Karl Marx](https://en.wikipedia.org/wiki/Karl_Marx)                           | [Das Kapital](https://en.wikipedia.org/wiki/Das_Kapital)                                                            | Marxism - need I say more? [1]                                             |
+| [Karl Marx](https://en.wikipedia.org/wiki/Karl_Marx)                           | [Das Kapital](https://en.wikipedia.org/wiki/Das_Kapital)                                                            | Marxism - need I say more? (1)                                             |
 | [Peter Kropotkin](https://en.wikipedia.org/wiki/Peter_Kropotkin)               | [The Conquest Of Bread](https://en.wikipedia.org/wiki/The_Conquest_of_Bread)                                        | Decentralized economic system based on mutual aid and voluntary cooperation |
 | Sven Smit ([McKinsey Global Institute](https://www.mckinsey.com/mgi/about-us)) | [A Century Of Plenty](https://www.amazon.co.uk/Century-Plenty-Story-Progress-Generations/dp/B0G66QJFDN)             |
 |Uma Vanka| [The Future Is BIG: How Emerging Technologies are Transforming Industry and Societies]()                            |
 |Avril Chester| [Leading with Humanity in an AI World]()                                                                            |
 
+
 Note:
-1. I included Karl Marx's "Kapital" which I have actually read but that's honestly a seriously difficult set of books to read and unless you're a masochist (I was 40 years ago) you would be much better off reading the much, much shorter summary written by Mary Marcy listed in the on-line articles below.  
+1. I included Karl Marx's "Kapital" which I have actually read all three volumes but that's honestly a seriously difficult set of books to read and unless you're a masochist (I was 40 years ago) you would be much better off reading the much, much shorter summary written by Mary Marcy listed in the on-line articles below.  
 
 ##  On-Line Articles
 
