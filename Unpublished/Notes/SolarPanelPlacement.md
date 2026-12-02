@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 I think it's a mixture of both government policy and commercial exploitation that's the problem. 
 
 For example, the best place to put solar panels is on the building itself but we don't do that because private energy generators want a continuous revenue stream rather than a one-off sale. So we subsidise the building of solar farms (about £3B a year) instead of spending that money on fitting solar panels to residential properties. If we did the latter then over time we significantly reduce the load on the national grid and save ourselves a lot of money.

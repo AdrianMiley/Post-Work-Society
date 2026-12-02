@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Gary Stevenson has picked the wrong enemy.
 The problem was never wealth. It's idle wealth. And you don't fix idle money by taxing it. You fix it by giving it somewhere better to go.
 I develop property for a living, so this tax is aimed partly at people like me. Which is exactly why I'm qualified to pick it apart.

@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Whether MMT is a good or bad thing depends on how it is used and what the newly created money is going to be used for.
 
 I'm definitely a Modern Monetary Theory advocate but with some additional caveats to restrict what can be done...

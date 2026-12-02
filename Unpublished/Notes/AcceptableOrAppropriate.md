@@ -1,3 +1,9 @@
+---
+title: Untitled
+layout: default
+parent: Unpublished
+nav_order: 1
+---
 Acceptable vs. Appropriate
 
 I once wrote an article titled "Why being acceptable is more important than being appropriate". 

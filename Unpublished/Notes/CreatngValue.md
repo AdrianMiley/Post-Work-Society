@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 We've spent 90 years building a safety net for a world that no longer exists.
 Everyone is arguing about how to save Social Security.
 I think we're asking the wrong question.

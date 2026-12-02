@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Artificial Scarcity
 
 Diamond prices have crashed 90%, and the industry that convinced you they were rare and valuable is collapsing.

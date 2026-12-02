@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 GDP
 
 The rate of GDP growth is obviously important in a world where billions of people still live in dire poverty. But some of the most important economic questions today are about how to achieve a particular type of growth. Today, there is a lot of talk about the need to make growth ‘smarter’ (led by investments in innovation), more sustainable (greener) and more inclusive (producing less inequality)

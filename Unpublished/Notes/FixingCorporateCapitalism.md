@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 The problem here is not Capitialism per se but Corporate Capitalism which unfortunately is the kind of Capitalism prevalent nowadays and mpost people aren;'t aware of the difference.
 
 The problem with Corporate Capitalsim is that it allows investors to extract profits from an operating corporation via periodic dividends whilst limiting their liability for future losses.

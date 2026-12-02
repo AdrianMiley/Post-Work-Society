@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 
 
 Also if we want people to commit regular time (as opposed to voluntary time) to something then there would need to be some reward for that. 

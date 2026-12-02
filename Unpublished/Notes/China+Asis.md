@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 I Like China and Asia and Korea and Japan I don't understand the hate? The Connected America: A Vision for the Next Generation
 In every age of humanity, there comes a moment when a generation must decide what kind of future it wants to leave behind. There are moments when people look at the world around them and realize that simply maintaining what exists is not enough. There are moments when the old foundations have carried us as far as they can, and the responsibility falls upon us to build the next foundation.
 America has always been shaped by those moments.

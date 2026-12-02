@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Marx built his entire economic system on the labor theory of value, and the labor theory of value is wrong. He claimed that the value of a good equals the socially necessary labor time embedded in it. This collapses the moment you ask why a bottle of water sells for ten dollars in the Mojave and fifty cents in Vienna. The labor is identical. The price is not.
 
 Carl Menger settled this in 1871 with his "Principles of Economics." Value is subjective. It arises from the ranking each acting person assigns to units of a good at the margin, not from hours sweated in production. A diamond commands a high price because the marginal unit satisfies an urgent want, while water, abundant, satisfies a trivial one. Marx never answered Menger because he could not. The "Capital" volumes he left unfinished circle the transformation problem endlessly: he could not reconcile labor values with the actual prices markets generate, and Eugen von Böhm-Bawerk demolished the attempt in 1896 in "Karl Marx and the Close of His System."

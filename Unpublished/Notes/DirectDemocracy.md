@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 In that making decisions about specific acts of legislation (as opposed to general direction of policy) requires the ability to scrutinise how those acts are written with attention to detail, specialist knowledge or a willingness to consult, listen to and understand those who have it, and at the very least a considerable investment of time (which is why being an MP is a job and paid as such). The majority of people would have few or none of these qualities and would just make a kneejerk vote based on whether the legislation was on their "side", without being able to see beyond that to the nuance of what's included, what's omitted, how exactly it's framed and what any unintended consequences might be. And Dunning-Kruger being what it is, it would be the stupidest people who have the least awareness of how profoundly unfit they are for the job, while the ones who are actually are quite capable might abstain from many votes due to awareness of their limitations. Sounds like a great way to lower the quality of legislative decision making.
 
 Thanks for the reply and all very good points you make. However I think most of them would also apply to our current system and in some cases it's even worse.

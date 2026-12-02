@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 ... and this is a key distinction identified by Marx.
 
 Someone that is self-employed and benefits from the proceeds of their own labour, i.e. takes both the profit and the wage elements of production, are to be encouraged.

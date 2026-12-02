@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 So Large language Modfels are a "dead-end". This shouldn't come as a surprise  because most of them are based on garbage anyway
 
 The alternative approach are Small Language Models (SLM) or what is commonly called a Book of Knowledge (BoK).

@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Is there a standard job function taxonomy used to categorize jobs?
 What is the standard industrial classification scheme used by the UK Office of National Statistics and what are the top level classifications in that scheme?
 Summarize UK employment numbers grouped by those top level classifications

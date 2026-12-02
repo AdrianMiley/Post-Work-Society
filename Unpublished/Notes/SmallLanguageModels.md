@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Small Language Models are the future of RAG-AI!
 
 I wrote something about Small Language Models a couple of years ago but now that I've "retired" and had more time to spend playing with the toys I'm even more convinced that for a lot of knowledge based activities it's Small Language Models rather than Large Language Models that are going to dominant in the future once the AI hype settles down a bit.

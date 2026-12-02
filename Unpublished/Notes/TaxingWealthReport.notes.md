@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Courtesy of Professor Richard Murphy's @Taxing Wealth Report 2024'
 The Taxing Wealth Report 2024 seeks to answer the question that every journalist loves to ask of every politician, which is ‘how are you going to pay for it?’, whatever 'it' might be.
 What we know is that all our leading political parties, and Labour most especially, are acting as if they still believe Liam Byrne’s claim, made in 2010, that ‘there is no money left’.

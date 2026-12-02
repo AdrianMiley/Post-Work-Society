@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 That's a very open ended question so here's a range of potential answers...
 
 1)	No, it won;t fix the world's problems. The only thing that will do that is the total extermination of the entire human race. The world (which is the planet and everything that is left on it) will then get along fine without us and almost certainly improve over time as the damage done by human beings is naturally repaired.

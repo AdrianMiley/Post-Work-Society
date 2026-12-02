@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Expand on this point as part of the wealth trend...
 	No, wealth is not just the accumulation of earned income. The more wealth you have the greater proportion of your wealth comes from unearned income. Your cash earns interest, your stocks earn dividends, your property earns rent. To quote my grandad, "Them that 'as, gets".
 

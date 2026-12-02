@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 A post-work society is a theoretical future where traditional, mandatory employment becomes mostly obsolete because of technological progress. In this kind of world, advanced artificial intelligence (AI), machine learning, and robotics take over the majority of repetitive, manual, and even complex cognitive tasks. [1, 2] 
 Instead of working to survive, people are freed from the requirement of a 40-hour workweek. Instead, they focus on personal fulfillment, community building, and creative passions. [3, 4] 
 ## Core Pillars of a Post-Work Society

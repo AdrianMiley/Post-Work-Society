@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 The only real moral obligation is that people would need to understand the social contract implied by UBI and actually applying it. Agt the basic level this means actively contributing into society rather than just being a consimer of societies resources.
 
 Unfortunately, that a very difficult concept to get across when so many people appear to be indoctrinated into a "dog-eat-dog" economic system where most people take what they can with the minimum of contribution (and I include people living on the passive income received from generational wealth in that bucket not just the work-shy).

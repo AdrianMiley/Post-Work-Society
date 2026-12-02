@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 
 I think something to also bear in mind is that Capitalism did not invent "trade", "market" or "the factors of production" (even though it likes to imply that it did) nor did it invent the *motivation* for producing goods for trading on a market. This is all Neo-Classical Economics which is completely independent of Capitalism.
 

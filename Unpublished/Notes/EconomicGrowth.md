@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 William Francis Anderson
   ·
 Cody Edwards "Consumption is an effect of growth and not the cause." Certainly investment in productive capacity is required to produce supply for consumption. And, a basic principle of entrepreneurship is to risk making investments in productive capacity in advance of actual consumption. But, I don't think the relationship of economic growth can be tied solely and strictly to either investment or consumption alone. It seems like a more symbiotic relationship exists between economic growth, investment and consumption. It feels like trying to argue "which came first, the chicken, or the egg."

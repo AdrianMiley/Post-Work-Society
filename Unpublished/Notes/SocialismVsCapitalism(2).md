@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Except that all of them (Mengers, Mises, Marx) were wrong because they were making assumptions based on what was possible at the time and, because it was 100+ years ago, not what is technically possible now.
 
 100 years ago Market Price was the only generally available indicator of consumer demand i.e. would a consumer pay a certain price for certain goods. If it sold then the price was good otherwise the price changed. On that basis pretty much all prices were speculative , set high and then bartered down to a discounted value agreeable to both buyer and seller.

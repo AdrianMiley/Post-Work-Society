@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Few arguments turn nastier, faster, than this one, and the reason is simple. Both sides are armed with real facts, and both think the other side is either greedy or thick.
 One camp says the rich are already carrying the country on their backs. They will point out, correctly, that the top 1 percent of earners pay around 30 percent of all income tax, and that the very top sliver pays more than the entire bottom half of the country combined. Tax them any harder, they warn, and the wealth creators simply pack up and leave for Dubai or Monaco, taking their money, their businesses and their tax with them. From where they stand, "tax the rich" is envy dressed up as fairness.
 The other camp says that stat is a magic trick. Yes, the rich pay loads of income tax, but the genuinely wealthy do not live off a salary. They take their money as capital gains and dividends, which are taxed far more gently. So while a nurse or a teacher hands over a big chunk of every pound they earn, someone living off assets can end up paying a smaller share of their income than the people who clean their offices.

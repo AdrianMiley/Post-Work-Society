@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
     What is the total wealth and total debt of the UK, EU and US?
     ...Also include corporate and personal debt estimates
     ...Subtract estimated assets held by external owners from analysis

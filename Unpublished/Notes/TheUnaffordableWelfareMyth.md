@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 CONFRONTING THE LIES ABOUT OUR 'UNAFFORDABLE' WELFARE BUDGET 📋🇬🇧
 Accusations that the UK’s welfare bill is "spiralling out of control" are being used to legitimise harsh cuts and redirect public funds toward increased military spending.
 However, official economic data and frontline constituency casework paint a completely different picture. The social security safety net isn't bloated—it is riddled with gaping holes, severe administrative delays, and systemic underpayments that leave vulnerable households facing severe hardship.

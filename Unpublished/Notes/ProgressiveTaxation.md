@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Hmmm, the right intent but clearly the wrong solution.
 
 If the intent was something simil;ar to progressive taxation so that wealthier people pay a higher rate for their electricity so that less wealthy people pay proportionally less then I'd be in support of this.

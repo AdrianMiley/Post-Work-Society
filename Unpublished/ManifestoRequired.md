@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 Not to sure about the US but here in the UK each of the main political parties publishes a manifesto stating what they intend to do if they get into power. That is what each elected representative of the party signs up to deliver in the next parliament if they achieve a majority.
 
 Come the next election that is a doxument that can then be referred to and compared against what  they actually did. The manifesto is (theoretically binding) and all representatives of that party who are elected are dobe so on the basis that they will deliver on those promises.

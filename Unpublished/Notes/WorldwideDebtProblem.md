@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 So this is a little story about money and where it all comes from. Just for a bit of context, there is a 330 trillion dollars worth of debt in the world. The value of all the companies listed all the way around the world is only about 130 trillion. And the alleged amount of cash floating around in deposits is about 120 to 180 trillion.
  In other words, there's a shitload more debt out there than there is in actual money. So the question is, where the fuck does it come from?
 In the case here of Australia, there's one of those rising alternative parties coming out called One Nation, and at the moment, they're getting their guts used for gators because of their economic policy. And I have to admit, some of their ideas are sound, but some of them are just fucking crazy.

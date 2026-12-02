@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 What would be the cost of the Universal Basic Income for every eligible person in the UK?
 Use Minimum Wafe figures based on a 35 hour working week and assume only Adults receive it
 Does any country already operate a UBI scheme and how does that example work?

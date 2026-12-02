@@ -1,3 +1,10 @@
+﻿---
+title: Untitled
+layout: default
+parent: Unpublished
+av_order: 1
+---
+
 The [United Kingdom](https://www.google.com/search?kgmid=/m/07ssc) organized its nationalised industries leading into the 1980s through a centralized statutory framework known as the "Morrisonian model," which placed state-owned assets under the control of independent public corporations. Conceived by Labour minister Herbert Morrison in the 1940s, this structural design aimed to manage the "commanding heights" of the economy by separating day-to-day business operations from direct political interference. [1, 2, 3, 4] 
 By 1979, this state-run sector accounted for roughly 10% of the UK’s economic output and 14% of its total capital investment. The organizational and operational structures governing these industries into the 1980s were defined by specific mechanisms: [5] 
 ## 1. The Public Corporation Structure
