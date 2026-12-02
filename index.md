@@ -34,4 +34,4 @@ These proposals are based in the following core objectives (in no particular ord
 - Provide a _"Minimum Guaranteed Incomes"_ so that people can afford to buy
 - Enable _"Direct Democracy"_ to make the Management of Society more responsive to the desires of the Citizens and remove the disproportionate influence of Non-Citizens
 
-This is also a continual work in progress and evolutionary in nature because it's not a small well-defined subject area and circumstances change over time and new innovations come along that alter what is possible and how to achieve the objectives of a Post Work Society.
+This is also a continual work in progress and evolutionary in nature because it's not a small well-defined subject area and circumstances change over time and new innovations come along that alter what is possible and how to achieve the objectives.
