@@ -1,4 +1,8 @@
 ---
+title: Developing Nations
+layout: default
+parent: Further Thoughts
+nav_order: 7
 ---
 #  Developing Nations
 
