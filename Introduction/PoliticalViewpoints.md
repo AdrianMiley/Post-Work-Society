@@ -1,5 +1,5 @@
 ---
-title: Ignoring Political Viewpoints
+title: Political Viewpoints
 layout: default
 parent: Introduction
 nav_order: 2
@@ -10,9 +10,11 @@ I'm not a big fan of labels (because they very rarely mean what people think the
 
 I'd probably describe myself as a [Liberal Socialist](https://en.wikipedia.org/wiki/Liberal_socialism) and a Democrat. i.e. someone who believes in [Democracy](https://en.wikipedia.org/wiki/Democracy) which probably makes me a [Democratic Socialist](https://en.wikipedia.org/wiki/Democratic_socialism)
 but there's also a large amount of [Libertarianism](https://en.wikipedia.org/wiki/Libertarianism) (mostly [Left-Libertarianism](https://en.wikipedia.org/wiki/Left-libertarianism)) and [Anarchism](https://en.wikipedia.org/wiki/Anarchism) and some [Marxism](https://en.wikipedia.org/wiki/Marxism) mixed in with that.
-I also believe in [Free Trade](https://en.wikipedia.org/wiki/Free_trade) and the [Free Market](https://en.wikipedia.org/wiki/Free_market) for non-essential goods with a massive dose of [Keynesian Economics](https://en.wikipedia.org/wiki/Keynesian_economics) laid over the top of that when it comes to the supply & demand needs of a Society.
+I also believe in [Free Trade](https://en.wikipedia.org/wiki/Free_trade) and the [Free Market](https://en.wikipedia.org/wiki/Free_market) with a massive dose of [Keynesian Economics](https://en.wikipedia.org/wiki/Keynesian_economics) laid over the top of that when it comes to the supply & demand needs of a Society.
 
-I know that combination sounds like it should be contradictory and a bit of a mess but it really isn't once you get to the root of each of them.
+I know that's quite a combination and sounds like it should be contradictory but it really isn't once you get to the root of each of them. 
+It's only a mess if you're dogmatic about things and try to apply a rigid definition of each of those terms and then try to make them all fit together.
+i try not to.
 
 So some basic principles I believe in are...
 - Some kind of organized Society is the best way to deliver the most benefit to the widest number of people.
