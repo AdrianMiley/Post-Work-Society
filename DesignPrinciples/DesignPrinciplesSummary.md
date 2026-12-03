@@ -5,11 +5,41 @@ nav_order: 3
 ---
 #   Design Principles
 
-In normal Application Development the Objectives or Requirements define the capability that we're trying to deliver and the success criteria (and we'll state those when we need to) and are generally quite concrete and measurable.
+I'm a big fan of Iterative Development ([Wikipedia](https://en.wikipedia.org/wiki/Iterative_and_incremental_development)) in the belief that long-running projects will be subject to many changes during their lifecycle so not conducive to "**Big Design Up-Front**" ([Wikipedia](https://en.wikipedia.org/wiki/Big_design_up_front)).
+
+In normal Application Development the Objectives or Requirements define the capability that we're trying to deliver and the success criteria that indicate when we're achieved those objectives (and we'll state those when we need to).
+Objectives are generally quite concrete and measurable.
 With Objectives or Requirements we can state what is required in a very specific way e.g. "Implement a new feature that allows users to do X" and we can clearly test whether that has been achieved or not.
 
-There are, however, an additional set of characteristics that we are trying to achieve that are not so easy to define in a concrete way and hence are not so easy to measure.
-These are what I'm referring to as **Design Principles** (sometimes called **Non-Functional Requirements** but I really dislike that term) because they define general characteristics that we are looking for in any solution.
+In addition to concrete functional objectives there are also an additional set of characteristics that we are trying to achieve that are non-functional (i.e. do not state what the system behaviour is) but are just as important to establishing success.
+These are what I'm referring to as **Design Principles** (sometimes called **Non-Functional Requirements** but I really dislike that term) because they define general characteristics that we are looking for in any solution so matter what problem the solution is trying to solve.
+
+Design Principles also tend to be a bit more abstract that Objectives or Requirements and hence are not so easy to define in a concrete way.
+They tend to include words like "maintainable", "scalable", "reproducible", "sustainable" and testing whether those things have been achieved is not a true or false outcome.
+They also tend to be difficult to measure
+
+Finally, we tend not to think about principles in the context of defining a Socio-Economic Framework such as the Post Work Society (or at least nobody has done so in any of the publications I've read on this subject) but I've always found them useful.
+
+Hence I included this section because I believe that desired Design Principles are not stated (and agreed upon) up-front then eventually the system being developed will deteriorate into chaos because different parts get built to a different set of underlying principles and eventually inconsistency breaks the system.
+
+##  What Does Good Look Like?
+
+Back in the days when I did a lot of consultancy one of the up-front questions I asked was "_What does good look like?_" (and, equally, "_What do we think is bad?_") irrespective of what any potential solution might be.
+This is quite a fundamental question because there's no point in proposing any solution that is unsustainable over time or is not scalable or that it is not reproducible or that it is not maintainable.
+
+Essentially, finding out that something is not fit for purpose after a lot of time and effort has been expended on a solution is a very expensive way to find out.
+
+So Design Principles serve a secondary purpose of contributing to the definition of success.
+
+Defining what good looks like also leads into answering the question "_What are we optimizing for?_" because once we have a set of principles we also have a set of things that need to be balanced against each other and potentially resulting in trade-offs.
+When that happens we need to be able to make decisions about what is more important and what is less important and hence what we are optimizing for.
+
+Plus, if we change the relative priority of a Design Principle then it inevitably will have a knock-on effect on the rest of the system and need to be carefully considered before changing them.
+In an extreme case what was previously a "good" solution might inadvertently become a "bad" solution. 
+
+This can only be done if they are clearly stated and agreed upon up-front.
+
+##   Principles vs Requirements
 
 | Feature      | Design Principles 🎨                                   | Business Requirements 💼                         |
 |--------------|--------------------------------------------------------|--------------------------------------------------|
@@ -18,16 +48,11 @@ These are what I'm referring to as **Design Principles** (sometimes called **Non
 | Driven by... | Human psychology, empathy, and design standards.       | Market demands, profit goals, and legal rules.   |
 | Example      | "Interfaces must load instantly and feel lightweight." | "The app must process payments via credit card." |
 
-A successful project needs both business requirements and Design Principles to succeed. 
-If you only follow business requirements, you might build a functional tool that is so frustrating to use that customers leave. 
-On the other hand, if you only follow design principles, you might build a beautiful, elegant product that fails to make any money or solve the core business problem.
+##  The Fundamental Principle
 
-Design Principles, once established, also create stability by ensuring that we don't keep changing direction when the next big thing comes along or keep searching for perfect solutions that do not exist and hence will never be achievable.
-
-Hence I included this section because I believe that if these are not stated (and agreed upon) up-front then eventually the system being developed will deteriorate into chaos because different parts get built to a different set of underlying principles and eventually inconsistency breaks the system.
-
-However ignoring the specific Design Principles the single most fundamental principle which is...
+Given my stated Iterative Development background the single most fundamental principle is...
 
     The only sign of success is a working solution that is being used by real people in the real world.
 
-That's it and if it's not that then all you have is "_Vapourware_" - a solution that only looks good on paper but doesn't actually exist! 
+Unfortunately, this Fundamental Principle itself raises a problem because this is speculative work and we don't have a real solution to test against so we can't know if the solution is actually working or not.
+
