@@ -2,7 +2,7 @@
 title: Scope And Objectives
 layout: default
 parent: Introduction
-nav_order: 1
+nav_order: 2
 ---
 #   Scope and Objectives
 

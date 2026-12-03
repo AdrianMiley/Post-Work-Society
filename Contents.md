@@ -9,9 +9,9 @@ This section provides a complete hierarchical set of links to each distinct page
 
 1. Contents (this section)
 2. [Introduction](./Introduction/IntroductionSummary)
-   1. [Scope and Objectives](Introduction/ScopeObjectives)
-   2. [Ignoring "The Left" and "The Right"](Introduction/PoliticalViewpoints)
-   3. [How To Read THis Book](Introduction/HowToReadThisBook)
+   1. [How To Read THis Book](Introduction/HowToReadThisBook)
+   2. [Scope and Objectives](Introduction/ScopeObjectives)
+   3. [Political Viewpoints](Introduction/PoliticalViewpoints)
    4. [Importance of Context](Introduction/ImportanceOfContext)
 4. [Design Principles](DesignPrinciples/DesignPrinciplesSummary)
    2. [Prioritizing People](DesignPrinciples/PrioritizingPeople)

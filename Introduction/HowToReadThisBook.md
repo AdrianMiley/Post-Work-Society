@@ -1,7 +1,8 @@
 ---
 title: How To Read This Book
 layout: default
-nav_order: 3
+parent: Introduction
+nav_order: 1
 ---
 # How To Read This Book
 

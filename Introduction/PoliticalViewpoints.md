@@ -2,7 +2,7 @@
 title: Political Viewpoints
 layout: default
 parent: Introduction
-nav_order: 2
+nav_order: 3
 ---
 #   Ignoring "The Left" and "The Right" Political Viewpoints
 
