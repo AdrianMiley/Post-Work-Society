@@ -14,23 +14,21 @@ The points of the quotes being that...
 - Everyday words and ideas seem clear to us only because we use them loosely.
 - The moment you try to define a concept or a word with absolute scientific precision, you realize how fuzzy and "vague" the boundaries of human thought actually are.
 
-Both of these points are worth bearing in mind when reading this "Definition of Terms" section because, unfortunately, what a word means is generally dependent on the context in which the word is being used.
+Both of these points are worth bearing in mind when reading this "_Basic Concept Definitions_" section because, unfortunately, what a word means is generally dependent on the context in which the word is being used.
 
-Academia has a need to be precise when presenting theories with a tendency to argue over exact definitions of individual words. 
-That's how it should be because Academics are trying to prove or disprove a theory.
+Academia has a need to be precise when presenting theories with a tendency to argue over exact definitions of individual words because Academics are trying to prove or disprove a theory or arguing over some fine nuance in differing opinions. 
 
-However communication with non-academics needs to be clear and use words that the general population would know the meaning of usually with a much looser definition.
-For example, I see lots of people regularly use the word "Capitalism" in conversations when they mostly mean "Corporate Capitalism" that is quite different to other kinds such as "State Capitalism" or "Cooperative Capitalism".
-I could argue over that distinction but rarely do because so long as I get the point being made (clarity) then the words being used become less important.
+Communication with non-academics, On the other hand, tends to use words with a much looser definition that is generally understood but not precisely defined.
 
-Throughout this work there are a number of fundamental concepts, such as "_Society_"; "_Economy_", "_Technology_" that are repeatedly used but whose meanings may not be clear and I'm likely using them in a very loose way because I want to be clear rather than precise.
-This is not intended to be an academic work.
+For example, "Capitalism" is widely used in conversations without bothering to define what exactly is meant by that word.
+In most cases, it normally means "Corporate Capitalism" which is a particular kind of Capitalism distinct from variations such as "State Capitalism" or "Cooperative Capitalism".
 
-So, calling these "Definitions of Terms" is really a bit of a misnomer because they are really explanations about my personal understanding of what that concept is and how I'm using using it.
+Another example of this would be "_Democracy_" is a means of electing people to manage a Society but there are many, many different ways that Democracy has been implemented in different kinds of Society.
 
-In most cases this is because the term is an "_umbrella term_" with no single universally agreed definition and is generally used to group specific variations together into a common classification.
-For example, "_Democracy_" is a means of electing people to manage a Society but there are many, many different ways that Democracy has been implemented in different kinds of Society. 
-Where there are significant variations that I think should be highlighted then I include them but almost certainly will not include a detailed and precise definition of what the term means.
+There are many other cases where we use a single word concept (an "_Umbrella Term_") to describe some general concept with no single universally agreed definition.
+In nearly all cases, it is generally used to group together concepts that share common characteristics.
+
+Where there are significant variations of a core concept that I think should be highlighted then I include them, normally in a "Types of ..." section, but almost certainly will not include a detailed and precise definition of what the each variation means.
 
 Concepts also tend to evolve over time so that what the term meant when it was originally coined (in some cases centuries ago) is not necessarily what it means nowadays. "_Money_" is an example of this.
 
@@ -73,7 +71,8 @@ classDiagram
     OnDemandService --> InternalMarket
 ```
 
-These kind of Concept Maps very quickly become unreadable as the number of terms and relationships between those terms increases. 
+These kind of Concept Maps very quickly become unreadable as the number of terms and relationships between those terms increases.
+The above diagram is already approaching unreadable.
 Consequently, in order to break this down into easier to consume chunks, I'm taking a "**Domain Decomposition**" approach with separate sections for each "**General Term**" (or Domain) and defining significant variations pertinent to this work within each General Term section.
 
 ```mermaid
@@ -98,7 +97,7 @@ mindmap
             "What Is Libertarianism"
 ```
 
-In some cases, I'm also including some history of a term where I think it's important to explain how we get from the original definition to either the agreed present day definition or the specific definition that I'm using.
+Finally, in some cases, I'm also including some history of a term where I think it's important to explain how we get from the original definition to either the agreed present day definition or the specific definition that I'm using.
 This leads to a less formal but hopefully more understandable explanation of what a term originally meant and what that same term generally means nowadays. 
 
 I also use a lot of references to Wikipedia pages because Wikipedia is a great start point for anyone that wants to read more detail on a particular topic and contains many cross-references and external links that provide additional information.
