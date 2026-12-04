@@ -52,4 +52,4 @@ I'm not proposing that we remove the need to gain the necessary permissions but 
 In particular we should proactively apply [Predictive Analytics](../../EnablingTechnologies/ComputerizedSystems) to predictive future energy requirements well in advance of the need materializing.
 
 We should also be shifting generation capabilities designed to meet variable consumption requirements closer to the consumer and hence removing it from the grid.
-This would all be part of building [Smart Houses](../Housing/SmartHouses).
+This would all be part of building [Smart Houses](../ResidentialHousing.md).

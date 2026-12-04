@@ -1,7 +1,7 @@
 ---
 title: Sustainable Energy
 layout: default
-parent: Providing Essential Services
+parent: Essential Basic Services
 nav_order: 1
 ---
 #   Sustainable Energy Management

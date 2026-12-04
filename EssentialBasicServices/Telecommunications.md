@@ -1,8 +1,8 @@
 ---
 title: Telecommunications
 layout: default
-parent: Providing Essential Services
-nav_order: 2
+parent: Essential Basic Services
+nav_order: 5
 ---
 #   Internet Communications
 

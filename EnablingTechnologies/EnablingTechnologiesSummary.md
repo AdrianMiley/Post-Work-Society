@@ -27,7 +27,7 @@ I've also tried to group the Technology together where there are multiple techno
 ||                                                                      |
 |-----|----------------------------------------------------------------------|
 | [Sustainable Energy Generation](EnergyProduction/EnergyProduction.md)| The generation, distribution, storage and consumption of electricity |
-| [Internet Communications](../EssentialBasicServices/Telecommunications/InternetCommunications)|                                                                      |
+| [Internet Communications](../EssentialBasicServices/Telecommunications.md)|                                                                      |
 | [Artificial Intelligence](ComputerizedSystems/ArtificialIntelligence.md)|                                                                      |
 | [Automation](./AutomatedProduction)|                                                                      |
 | [Computerized Systems](./ComputerizedSystems)|                                                                      |

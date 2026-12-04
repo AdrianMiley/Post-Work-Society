@@ -1,7 +1,7 @@
 ---
 title: Water Management 
 layout: default
-parent: Providing Essential Services
+parent: Essential Basic Services
 nav_order: 3
 ---
 #   Water Management

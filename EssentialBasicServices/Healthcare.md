@@ -1,7 +1,7 @@
 ---
 title: Healthcare
 layout: default
-parent: Providing Essential Services
+parent: Essential Basic Services
 nav_order: 6
 ---
 #   Healthcare
