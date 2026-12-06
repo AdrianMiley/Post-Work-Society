@@ -6,22 +6,21 @@ nav_order: 7
 ---
 #   Continuous Education
 
-There’s a meaningful difference between systems where people participate voluntarily, because they expect to be better off, and systems where participation is compelled.
+    "Maybe education is wasted on the young," : Gregory Benford
 
-Most kids will never be taught to think about that distinction. They’ll learn that markets exist and governments regulate them. 
-They won’t learn to ask where voluntary cooperation ends and compulsion begins, or what that difference means for how people actually live.
+This quote was made in the context of a discussion about how to best prepare young people for a future that is increasingly uncertain and rapidly changing. 
+The idea is that the traditional model of education, which **_front-loads learning_** into the early years, may not be the most effective way to equip individuals with the skills and knowledge they need to thrive in a complex and dynamic world.
 
-That question applies almost everywhere. And the kids who learn to ask it early have a framework that works far beyond any economics class.
+It does however beg the question of what Life-Long Education would look like with Generative-AI and Domain Specific Language Models.
 
-That’s what the Tuttle Twins books are built to teach. The real principles behind how systems work, introduced early and clearly enough to stick.
+It's probably non-arguable that a certain amount pf formative education is necessary in early years to provide a foundation of knowledge and skills. 
+However, the quote suggests that the timing and structure of education beyond that formative education could be reconsidered to better align with the realities of modern life.
 
-It’s not an either/or proposition. 
-It should be a highly regulated market to promote fair competition, outlaw or regulate monopolies, make sure companies don’t externalize their costs and harm onto the public, and prevent dishonesty and dangerous products. 
-The government should also provide goods and services that the private sector cannot do well such as roads, police and fire, schools, assistance for the poor and disabled, and health care. 
-This is known as a Social Democracy. 
-Most people in the U.S. prefer this when you remove the dishonest labels and fear mongering.
+One of the fundamental changes will probably be in the area of "qualifications" and "certifications" which are currently the main way that people demonstrate their knowledge and skills to employers and society.
+However when there is no need to do that then the qualifications become much less significant and the focus will be on the actual knowledge and acquiring skills that people for personal rather than on formal credentials.
 
-A recent comment by 'hands-on' practitioners of the divine economy theory:
-"The Divine Economy Model is becoming more than a learning resource—it is evolving into a practical research tool in our Student Voices in Policy outreaches.
-Our students don't just discuss problems. They identify real community challenges, collect evidence and statistics, analyze root causes, and develop practical policy and entrepreneurial solutions for their schools, communities, and Uganda at large.
-"The market is where knowledge flows to and from in a civilization." — Bruce Koerber
+We also have the problem of how to encourage people to continue learning when "_getting a better job_" is no longer a primary motivator.
+
+There is a meaningful difference between systems where people participate voluntarily, because they expect to be better off, and systems where participation is compelled.
+Most children will never be taught to think about that distinction.
+
