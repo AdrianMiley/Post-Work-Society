@@ -13,11 +13,11 @@ So now we need to put together some proposals for how we construct a sustainable
 Obviously this is a complicated subject and, consequently, "reform" is not a one dimensional thing with a single solution that will solve all our problems.
 
 This is where I think a lot of the ideas being pushed by one group or another currently fall down. 
-An economic theory such as [Guaranteed Minimum Income](./EconomicReform/GuaranteedMinimumIncome) or [State Owned Enterprises](./EconomicReform/StateOwnedEnterprises) or any of the other proposed economic reforms are not going to solve problems on their own and even in combination won't work without also [Reforming Politics](./DemocraticReform/DemocraticReformSummary) to extend democracy to more people and reduce the influence of "powerful people" and [Social Reform](./SocialReform/SocialReformSummary) to change the way people view their place in society.
+An economic theory such as [Guaranteed Minimum Income](./EconomicReform/GuaranteedMinimumIncome) or [State Owned Enterprises](./EconomicReform/StateOwnedEnterprises) or any of the other proposed economic reforms are not going to solve problems on their own and even in combination won't work without also [Reforming Politics](ModernizingPolitics/ModernizingPolitics) to extend democracy to more people and reduce the influence of "powerful people" and [Social Reform](./SocialReform/SocialReformSummary) to change the way people view their place in society.
 
 All three of these aspects need to be changed concurrently and it's a bit of a rats nest of interrelated topics but in line with my fondness for Domain Decomposition as an approach to solving difficult problems I tried to break it down into manageable chunks and then look at each one in turn.
 So I've broken it down into...
-- [Democratic Reform](DemocraticReform/DemocraticReformSummary)
+- [Modernizing Democracy](ModernizingPolitics/ModernizingPolitics)
 - [Economic Reform](EconomicReform/EconomicReformSummary)
 - [Social Reform](SocialReform/SocialReformSummary)
 

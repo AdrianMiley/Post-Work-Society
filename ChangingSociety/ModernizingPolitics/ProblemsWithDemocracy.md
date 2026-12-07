@@ -1,7 +1,7 @@
 ---
 title: Problems With Democracy  
 layout: default
-parent: Democratic Reform
+parent: Modernizing Democracy
 nav_order: 2
 ---
 #  The Problems with Democracy

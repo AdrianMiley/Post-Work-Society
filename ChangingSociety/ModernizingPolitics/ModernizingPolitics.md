@@ -1,5 +1,5 @@
 ---
-title: Democratic Reform
+title: Modernizing Democracy
 layout: default
 parent: Reforming Society
 nav_order: 1

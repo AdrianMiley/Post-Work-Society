@@ -1,7 +1,7 @@
 ---
 title: Blocking Government Overreach
 layout: default
-parent: Democratic Reform
+parent: Modernizing Democracy
 nav_order: 7
 ---
 #   Blocking Government Overreach

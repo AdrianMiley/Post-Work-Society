@@ -87,4 +87,4 @@ These responses are usually instigated by a Government managing a particular Soc
 - anti-trust enforcement to protect consumers by keeping market competition alive, ensuring that companies must compete with each other rather than collude to form a cartel or monopoly.
 - democratic ownership like Cooperatives and State Owned Enterprises. 
 
-These I'll be exploring in more detail in the section on [Economic Reform](../ReformingSociety/EconomicReform/EconomicReformSummary)
+These I'll be exploring in more detail in the section on [Economic Reform](../ChangingSociety/EconomicReform/EconomicReformSummary)

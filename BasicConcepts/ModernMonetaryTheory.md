@@ -123,4 +123,4 @@ The only difference is that the borrower and the lender are the same entity i.e.
 A secondary aspect of Modern Monetary Theory advocates for a centrally funded, locally administered job guarantee which serves as a macro-economic stabilizer creating a baseline for wages and achieving true full employment.
 As a principle this one actually goes back to the 1950 / 1960's in the UK where the government, through the ownership of nationalized industries and local government services, was the employer of last resort for many of the working population.
 
-However, I'm not going to explain that here because it is more appropriate to cover it in [Job Guarantee](../ReformingSociety/EconomicReform/JobGuarantee.md) as part of [Reforming Society](../ReformingSociety/ReformingSocietySummary) because this aspect would be significantly different in a Post Work Society.
+However, I'm not going to explain that here because it is more appropriate to cover it in [Job Guarantee](../ChangingSociety/EconomicReform/JobGuarantee.md) as part of [Reforming Society](../ChangingSociety/ReformingSocietySummary) because this aspect would be significantly different in a Post Work Society.

@@ -1,7 +1,7 @@
 ---
 title: Direct Democracy
 layout: default
-parent: Democratic Reform
+parent: Modernizing Democracy
 nav_order: 10
 ---
 #  Direct Democracy

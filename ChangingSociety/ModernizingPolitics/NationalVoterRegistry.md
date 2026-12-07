@@ -1,7 +1,7 @@
 ---
 title: National Voter Registry
 layout: default
-parent: Democratic Reform
+parent: Modernizing Democracy
 nav_order: 14
 ---
 #   National Voter Registry

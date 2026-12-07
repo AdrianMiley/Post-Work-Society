@@ -1,7 +1,7 @@
 ---
 title: Electronic Voting
 layout: default
-parent: Democratic Reform
+parent: Modernizing Democracy
 nav_order: 12
 ---
 #  Electronic Voting

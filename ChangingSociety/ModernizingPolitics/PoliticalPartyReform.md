@@ -1,7 +1,7 @@
 ---
 title: Political Party Reform
 layout: default
-parent: Democratic Reform
+parent: Modernizing Democracy
 nav_order: 20
 ---
 #   Political Party Reform

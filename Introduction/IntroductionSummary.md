@@ -44,9 +44,9 @@ There are lots of published visions of how to improve some aspect of society but
 
 This I think is important because society is complex and just fixing one part of it will not necessarily produce a net overall benefit. We have to think about the holistic whole in order to achieve something that is both sustainable and can be iteratively improved over time.
 
-In my mind this can be delivered by [Reforming Society](../ReformingSociety/ReformingSocietySummary) and utilizing [Enabling Technologies](../EnablingTechnologies/EnablingTechnologiesSummary) that potentially provide the capabilities that we need in order to achieve our Objectives.
+In my mind this can be delivered by [Reforming Society](../ChangingSociety/ReformingSocietySummary) and utilizing [Enabling Technologies](../EnablingTechnologies/EnablingTechnologiesSummary) that potentially provide the capabilities that we need in order to achieve our Objectives.
 
 However, these kind of fundamental changes to Society are just the tip of the iceberg and there are many implications that go beyond the proposed structural Economic and Political Reform.
-Finally, although not an essential part of creating a Post Work Society there are [further implications](../FurtherThoughts/FurtherThoughts) to doing so including a certain amount of [Social Reform](../ReformingSociety/SocialReform/SocialReformSummary) to establish the expectations that Citizens should have about the Society in which they live (or propose to live in).
+Finally, although not an essential part of creating a Post Work Society there are [further implications](../FurtherThoughts/FurtherThoughts) to doing so including a certain amount of [Social Reform](../ChangingSociety/SocialReform/SocialReformSummary) to establish the expectations that Citizens should have about the Society in which they live (or propose to live in).
 
 Finally, everything should have a [Getting There](../GettingThere/GettingThereSummary) plan outlining how we get from where we are now to where we want to be and criteria for [how we measure success](../GettingThere/MeasuringSuccess) to show how well we are achieving it and where we can make on-going improvements.
