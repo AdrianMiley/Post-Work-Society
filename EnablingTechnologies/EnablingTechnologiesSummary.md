@@ -31,7 +31,7 @@ I've also tried to group the Technology together where there are multiple techno
 | [Artificial Intelligence](ComputerizedSystems/ArtificialIntelligence.md)|                                                                      |
 | [Automation](./AutomatedProduction)|                                                                      |
 | [Computerized Systems](./ComputerizedSystems)|                                                                      |
-| [Interplanetary Mining](./InterPlanetaryMining)|                                                                      |
+| [Interplanetary Mining](../FurtherThoughts/InterPlanetaryMining.md)|                                                                      |
 
 Of course, we have to be careful about the Gartner "Technology Hype Cycle"...
 

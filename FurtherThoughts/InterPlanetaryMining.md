@@ -1,8 +1,8 @@
 ---
 title: Interplanetary Mining
 layout: default
-parent: Enabling Technologies
-nav_order: 4
+parent: Further Thoughts
+nav_order: 7
 ---
 #   Interplanetary Mining
 
